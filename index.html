@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mnożenie</title>
+</head>
+<body>
+    <h1>mnożenie</h1>
+    <p>Wprowadź dwie liczby kliknij przycisk aby zobaczyć wynik.</p>
+
+    <input type="number" id="number1" >
+    <input type="number" id="number2" >
+    <button onclick="mnozenie()">Mnożenie</button>
+
+   <h2> Odp: <div id="wyświetl"> </div> </h2>
+
+    <script>
+        function mnozenie() {
+            let num1 = document.getElementById('number1').value;
+            let num2 = document.getElementById('number2').value;
+            let wynik = num1 * num2;
+            document.getElementById('wyświetl').innerHTML = wynik;
+        }
+    </script>
+    
+</body>
+</html>
